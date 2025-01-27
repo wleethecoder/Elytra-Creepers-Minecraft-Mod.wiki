@@ -10,6 +10,8 @@ Elytra creepers were trained to track down targets moving at a constant speed, s
 
 Elytra creepers take twice the damage when flying. Taking any kind of damage (arrows, snowballs, swords, etc.) breaks their elytras, causing them to fall to the ground and potentially die from fall damage. None of these behaviors apply if elytra creepers take fire damage.
 
+When elytra creepers spawn, they cannot despawn naturally until they land on the ground. Once they land on the ground, they cannot fly again.
+
 # Advancements
 | Advancement | In-game description | Parent | Actual requirements (if different) |
 | - | - | - | - |
